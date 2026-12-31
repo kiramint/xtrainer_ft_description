@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.8)
+project(xtrainer_ft_description NONE)
+find_package(ament_cmake REQUIRED)
+install(DIRECTORY urdf meshes launch config rviz DESTINATION share/${PROJECT_NAME})
+install(FILES README.md LICENSE.dobot DESTINATION share/${PROJECT_NAME})
+ament_package()
